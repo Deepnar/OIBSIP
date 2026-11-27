@@ -1,0 +1,16 @@
+# OIBSIP · Oasis Infobyte Internship Program
+
+**Deepesh Sonar** · Data Science track · AICTE OIB-SIP, November 2026
+
+| # | Task |
+|---|---|
+| 1 | [Iris Flower Classification](DataScience-Task1-IrisClassification/) |
+
+Each folder has the notebook (`Deepesh_Sonar_TaskN.ipynb`), a README with the results, the dataset in `data/` and the saved charts in `outputs/`.
+
+## Setup
+```bash
+uv sync
+uv run python -m ipykernel install --user --name oibsip --display-name "OIBSIP (Python 3.11)"
+uv run jupyter lab
+```
