@@ -6,6 +6,7 @@
 |---|---|
 | 1 | [Iris Flower Classification](DataScience-Task1-IrisClassification/) |
 | 2 | [Unemployment Analysis with Python](DataScience-Task2-UnemploymentAnalysis/) |
+| 3 | [Car Price Prediction with Machine Learning](DataScience-Task3-CarPricePrediction/) |
 
 Each folder has the notebook (`Deepesh_Sonar_TaskN.ipynb`), a README with the results, the dataset in `data/` and the saved charts in `outputs/`.
 
